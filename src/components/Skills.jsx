@@ -7,15 +7,16 @@ export function Skills() {
 
   const techStack = [
     'Java (Spring Boot)', 'React 19', 'TypeScript', 'JavaScript (ES6+)',
-    'Python', 'Go', 'Agentes de IA', 'HTML5 & CSS3',
-    'Node.js', 'SQL & Bancos Relacionais', 'Docker', 'Git & GitHub',
-    'REST APIs', 'Vite', 'Tailwind CSS', 'Handlebars'
+    'Python', 'LangGraph', 'FastAPI', 'Gemini Live API & LLMs',
+    'RAG (BM25 & FTS5)', 'Pydantic & Pytest', 'Go', 'Agentes de IA',
+    'HTML5 & CSS3', 'Node.js', 'SQL & Bancos Relacionais', 'Docker',
+    'Git & GitHub', 'REST APIs', 'Vite', 'Tailwind CSS', 'Handlebars'
   ]
 
   const contributions = [
     'Desenvolvimento de aplicações web responsivas e modernas',
     'Criação de APIs RESTful estruturadas e escaláveis com Java Spring Boot',
-    'Automação de processos e integração com Agentes de IA',
+    'Engenharia de Agentes de IA com LangGraph, RAG, Guardrails e Voz em Tempo Real',
     'Experiência com ferramentas DevOps e linguagem Go',
     'Colaboração eficiente em equipe usando Git & metodologias ágeis',
     'Foco em qualidade de código, boas práticas e aprendizado rápido'
