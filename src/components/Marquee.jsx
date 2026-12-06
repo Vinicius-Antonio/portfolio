@@ -2,14 +2,14 @@ import React from 'react'
 
 export function Marquee() {
   const items = [
-    'Engenharia de Software 2026',
-    'Java Spring Boot & REST APIs',
+    'Engenharia de Software · UTFPR',
+    'Java Spring Boot & NestJS',
     'React 19 & TypeScript',
-    'Agentes de IA & Data Pipelines',
-    'Go & DevOps',
-    'Desenvolvimento Full-Stack',
-    'UTFPR · 6º Período',
-    'Aprendizado Contínuo & Agilidade'
+    'Agentes de IA · LangGraph & Gemini',
+    'FastAPI · RAG & Guardrails',
+    'PostgreSQL · Prisma & Redis',
+    'Go · Docker & Podman',
+    'GitHub Actions & CI/CD'
   ]
 
   return (

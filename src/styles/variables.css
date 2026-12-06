@@ -1,8 +1,12 @@
 :root {
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
   /* Light Theme Colors */
   --paper: #f6f6f2;
   --ink: #15221e;
-  --muted: #5b6862;
+  --muted: #53605b;
   --line: #d4dad5;
   --green: #12634e;
   --green-hover: #0d503e;
@@ -14,12 +18,21 @@
   --shadow: 0 18px 55px rgba(23, 40, 32, 0.08);
   --shadow-hover: 0 24px 65px rgba(18, 99, 78, 0.15);
 
+  /* Accessible Hero Gradient & Primary Button */
+  --hero-em-gradient: linear-gradient(135deg, #0c5240, #1a8762);
+  --button-primary-bg: #12634e;
+  --button-primary-hover: #0d503e;
+  --button-primary-text: #ffffff;
+  --focus-card-bg: #12634e;
+  --focus-card-border: #12634e;
+  --ring: 0 0 0 3px rgba(18, 99, 78, 0.35);
+
   /* Nav Blur */
-  --nav-bg: rgba(246, 246, 242, 0.85);
+  --nav-bg: rgba(246, 246, 242, 0.88);
 
   /* Code / Tech Tag */
   --tag-bg: #edf1ee;
-  --tag-color: #395048;
+  --tag-color: #2d443c;
 
   /* Project Section */
   --projects-bg: #e8ece8;
@@ -36,10 +49,10 @@
   --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-[data-theme="dark"] {
+[data-theme='dark'] {
   --paper: #0e1614;
   --ink: #f0f4f2;
-  --muted: #94a39b;
+  --muted: #9eb0a7;
   --line: #21332c;
   --green: #25a46f;
   --green-hover: #1e875b;
@@ -51,10 +64,18 @@
   --shadow: 0 18px 55px rgba(0, 0, 0, 0.4);
   --shadow-hover: 0 24px 65px rgba(37, 164, 111, 0.25);
 
+  --hero-em-gradient: linear-gradient(135deg, #2ec285, #d8ee79);
+  --button-primary-bg: #167a56;
+  --button-primary-hover: #13684a;
+  --button-primary-text: #ffffff;
+  --focus-card-bg: #114f3d;
+  --focus-card-border: #1e6f56;
+  --ring: 0 0 0 3px rgba(216, 238, 121, 0.45);
+
   --nav-bg: rgba(14, 22, 20, 0.88);
 
   --tag-bg: #1d2e29;
-  --tag-color: #a4c4b5;
+  --tag-color: #b4d4c5;
 
   --projects-bg: #09100e;
   --projects-grid: #1a2a24;

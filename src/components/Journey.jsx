@@ -8,17 +8,20 @@ export function Journey() {
     {
       time: 'Atual · 6º período',
       title: 'Engenharia de Software — UTFPR',
-      description: 'Universidade Tecnológica Federal do Paraná. Construção de base sólida em arquitetura de software, estrutura de dados, orientação a objetos, banco de dados e metodologias ágeis de desenvolvimento.'
+      description:
+        'Universidade Tecnológica Federal do Paraná. Base sólida em arquitetura de software, estruturas de dados, orientação a objetos, banco de dados, gerência de configuração e métodos ágeis.'
     },
     {
-      time: 'Evolução Constante',
-      title: 'Projetos Práticos & Inteligência Artificial',
-      description: 'Desenvolvimento Full-Stack com Java Spring Boot, React 19 e TypeScript. Automação com Agentes de IA e APIs de LLMs em Python. Projetos de DevOps em Go.'
+      time: 'Full-Stack, IA & Open Source',
+      title: 'Sistemas em Produção & Engenharia de Agentes',
+      description:
+        'Construção de plataformas como Despertar para a Ciência e AcadFlow (NestJS, React, PostgreSQL, CI/CD e Docker/Podman), sistemas de IA (Ren, SmartDesk, iFood Triage Agent) e a biblioteca TypeScript react-guardrails.'
     },
     {
       time: 'Próximo Passo',
-      title: 'Desenvolvedor Java Jr / Full-Stack',
-      description: 'Em busca de integração em um time de produto para somar com curiosidade, disciplina e entregas de código com valor de negócio. Interesse em vagas de Desenvolvedor Java Jr e Full-Stack.'
+      title: 'Desenvolvedor Full-Stack, Backend & IA',
+      description:
+        'Em busca de integração em um time de produto para somar com disciplina técnica, visão de arquitetura e entregas de código bem testado com Java Spring Boot, TypeScript/NestJS, React ou Python.'
     }
   ]
 
@@ -27,8 +30,8 @@ export function Journey() {
       <div>
         <p className="section-label">Formação &amp; Trajetória</p>
         <h2 className="section-title">Evolução constante guiada pela prática.</h2>
-        <p style={{ color: 'var(--muted)', maxWidth: '320px', lineHeight: 1.6 }}>
-          Uma visão geral sobre meus estudos, áreas de foco e objetivos profissionais.
+        <p className="journey-lead">
+          Uma visão geral sobre minha formação na UTFPR, projetos entregues e objetivos profissionais.
         </p>
       </div>
 

@@ -1,29 +1,45 @@
 import { useEffect, useRef } from 'react'
 
-export function useScrollReveal(options = {}) {
+export function useScrollReveal(threshold = 0.02, rootMargin = '0px 0px -40px 0px') {
   const ref = useRef(null)
 
   useEffect(() => {
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('revealed')
-        observer.unobserve(entry.target)
-      }
-    }, {
-      threshold: 0.15,
-      ...options
-    })
-
     const element = ref.current
-    if (element) {
-      element.classList.add('reveal')
-      observer.observe(element)
+    if (!element) return
+
+    const prefersReducedMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+
+    if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') {
+      element.classList.add('revealed')
+      return
     }
+
+    const rect = element.getBoundingClientRect()
+    if (rect.top < window.innerHeight * 0.98) {
+      element.classList.add('revealed')
+      return
+    }
+
+    element.classList.add('reveal')
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed')
+          observer.unobserve(entry.target)
+        }
+      },
+      { threshold, rootMargin }
+    )
+
+    observer.observe(element)
 
     return () => {
-      if (element) observer.unobserve(element)
+      observer.disconnect()
     }
-  }, [options])
+  }, [threshold, rootMargin])
 
   return ref
 }

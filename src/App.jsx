@@ -14,9 +14,12 @@ import { Footer } from './components/Footer'
 export function App() {
   return (
     <ThemeProvider>
+      <a className="skip-link" href="#conteudo-principal">
+        Pular para o conteúdo
+      </a>
       <ScrollProgress />
       <Navbar />
-      <main>
+      <main id="conteudo-principal">
         <Hero />
         <Marquee />
         <About />

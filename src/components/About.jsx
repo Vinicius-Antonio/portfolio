@@ -13,12 +13,16 @@ export function About() {
 
       <div>
         <p className="about-intro">
-          Sou estudante de <strong>Engenharia de Software</strong> na <strong>UTFPR</strong> (Universidade Tecnológica Federal do Paraná), no 6º período, apaixonado por construir aplicações modernas, escaláveis e eficientes.
+          Sou estudante de <strong>Engenharia de Software</strong> na <strong>UTFPR</strong> (Universidade Tecnológica
+          Federal do Paraná), no 6º período, focado em construir aplicações modernas, testáveis e prontas para produção.
         </p>
 
         <p className="about-detail">
-          Venho desenvolvendo sistemas que vão de plataformas <strong>Full-Stack</strong> (React 19, Java Spring Boot e Docker) a <strong>pipelines automatizadas de Inteligência Artificial</strong> em Python, além de projetos em <strong>Go</strong> e ferramentas de CLI.
-          Busco uma oportunidade onde possa colaborar ativamente com um time de tecnologia, aplicar boas práticas de engenharia e continuar evoluindo em ritmo acelerado.
+          Na prática, atuo de ponta a ponta: de plataformas <strong>Full-Stack</strong> com arquitetura de Portas e
+          Adaptadores, CI/CD e contêineres (<strong>Despertar para a Ciência</strong>, <strong>AcadFlow</strong> e{' '}
+          <strong>Comandei</strong>) a <strong>sistemas agênticos de IA</strong> em Python (<strong>Ren</strong>,{' '}
+          <strong>SmartDesk AI Agent</strong> e <strong>iFood Incident Triage Agent</strong>), além de bibliotecas
+          open-source como <strong>react-guardrails</strong> e ferramentas em <strong>Go</strong>.
         </p>
 
         <div className="facts">
@@ -27,12 +31,12 @@ export function About() {
             <span>Eng. de Software · 6º período</span>
           </div>
           <div className="fact">
-            <strong>Full-Stack</strong>
-            <span>Front, Back, IA &amp; DevOps</span>
+            <strong>Full-Stack &amp; IA</strong>
+            <span>APIs, Frontend, Agentes &amp; CI/CD</span>
           </div>
           <div className="fact">
             <strong>2026</strong>
-            <span>disponível para oportunidades</span>
+            <span>Disponível para oportunidades</span>
           </div>
         </div>
       </div>
